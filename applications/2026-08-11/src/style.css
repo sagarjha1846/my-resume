@@ -1,0 +1,73 @@
+/* ATS-safe: single column, no tables, no floats, no icons, no graphics,
+   no headers/footers, standard section headings, selectable text. */
+@page { size: A4; margin: 13mm 14mm; }
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 10pt;
+  line-height: 1.34;
+  color: #000;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: 17pt;
+  letter-spacing: 0.5pt;
+  margin: 0 0 2pt 0;
+  font-weight: bold;
+}
+
+.tagline {
+  font-size: 10pt;
+  margin: 0 0 2pt 0;
+}
+
+.contact {
+  font-size: 9.5pt;
+  margin: 0 0 9pt 0;
+}
+
+h2 {
+  font-size: 10.5pt;
+  letter-spacing: 0.6pt;
+  text-transform: uppercase;
+  margin: 11pt 0 4pt 0;
+  padding-bottom: 2pt;
+  border-bottom: 1px solid #000;
+  font-weight: bold;
+}
+
+p { margin: 0 0 6pt 0; }
+
+.summary { margin: 0 0 2pt 0; text-align: left; }
+
+.skill { margin: 0 0 3pt 0; }
+.skill strong { font-weight: bold; }
+
+.job { margin: 0 0 8pt 0; }
+
+.job-line {
+  margin: 0;
+  font-size: 10pt;
+}
+
+.job-line .co { font-weight: bold; }
+.job-line .dates { font-weight: normal; }
+.job-role { margin: 0 0 2pt 0; font-style: italic; }
+
+ul { margin: 2pt 0 0 0; padding-left: 15pt; }
+li { margin: 0 0 2.5pt 0; }
+
+.proj-name { font-weight: bold; }
+.proj-tech { font-style: italic; }
+
+.edu { margin: 0; }
+
+/* Cover letter specifics */
+.letter-meta { margin: 0 0 10pt 0; font-size: 9.5pt; }
+.letter p { margin: 0 0 8pt 0; text-align: left; }
+.letter { font-size: 10.5pt; line-height: 1.42; }
+.sig { margin-top: 10pt; }

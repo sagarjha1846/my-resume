@@ -1,0 +1,81 @@
+<html><head><meta charset="utf-8"><title>Sagar Jha - Resume</title><link rel="stylesheet" href="style.css"></head>
+<body>
+
+<h1>SAGAR JHA</h1>
+<p class="tagline">AI Systems &amp; Backend Engineer &middot; LLM Agents &middot; Orchestration &middot; RAG &middot; Node.js / TypeScript</p>
+<p class="contact">Mumbai, India | +91 88503 38145 | sagar.jharavi@gmail.com | linkedin.com/in/saagar-jha-b26840163 | github.com/sagarjha1846</p>
+
+<h2>Professional Summary</h2>
+<p class="summary">Engineer who builds LLM systems and the production plumbing they need to be trustworthy. Designed and shipped v1 of an agent to pre-production &mdash; LLM orchestration, tool and workflow execution, and prompt and context management &mdash; and wrote the PRDs behind it. Six years of backend and full-stack work on Node.js, TypeScript, and PostgreSQL means the reliability layer around a model is familiar territory: event queues, idempotency, transaction-safe audit trails, and incident response. Work with LLMs daily across multiple providers (OpenAI, Claude, Grok) and apply RAG and embeddings where retrieval beats prompting.</p>
+
+<h2>Technical Skills</h2>
+<p class="skill"><strong>AI &amp; LLM Systems:</strong> LLM integration, agentic workflows (orchestration, tool use, memory), prompt engineering, context management, RAG and embeddings, multi-model providers (OpenAI, Claude, Grok), AI-assisted development</p>
+<p class="skill"><strong>Languages:</strong> TypeScript, JavaScript, Python, SQL</p>
+<p class="skill"><strong>Backend &amp; Integration:</strong> Node.js, Express, NestJS, REST APIs, microservices, event-driven architecture, RabbitMQ, Socket.IO, backend architecture patterns</p>
+<p class="skill"><strong>Data &amp; Retrieval:</strong> PostgreSQL, Redis, Sequelize, schema and data modeling, query optimization, indexing, migrations</p>
+<p class="skill"><strong>Reliability &amp; Architecture:</strong> System design, distributed systems, idempotency, outbox pattern, retry and dead-letter strategies, production monitoring and incident response, CI/CD, testing, SOLID, OOP</p>
+<p class="skill"><strong>Cloud:</strong> AWS (Lambda, S3, Amplify, Cognito), Firebase Cloud Messaging</p>
+<p class="skill"><strong>Security:</strong> Custom JWT (asymmetric keys), Argon2, OAuth / SSO, MFA, RBAC, session management, distributed audit trails, VAPT remediation</p>
+<p class="skill"><strong>Frontend:</strong> React, Next.js, Vite, Module Federation (microfrontends), Material UI, Ant Design, Tailwind CSS</p>
+
+<h2>Professional Experience</h2>
+
+<div class="job">
+<p class="job-line"><span class="co">SUCH AI</span> <span class="dates">&mdash; November 2025 to Present</span></p>
+<p class="job-role">Full-Stack Engineer (Backend &amp; Platform), Mumbai, India</p>
+<ul>
+<li>Designed and shipped v1 of an LLM agent to pre-production, covering orchestration, tool and workflow execution, and prompt and context management, and wrote the PRDs that defined its scope and behaviour.</li>
+<li>Brought an AI-native approach to enterprise automation through the agent's tool and workflow execution layer.</li>
+<li>Built a transaction-safe distributed audit trail with audit mirroring, event queues, and idempotency, so automated and agent-driven actions remain traceable and replay-safe.</li>
+<li>Designed a 15+ table PostgreSQL schema for a legal document-lifecycle microservice with a JSONB-based state-machine trigger, an outbox pattern for reliable cross-service events, and deferred foreign keys for circular references.</li>
+<li>Generalized the RBAC, approval, and notification platform I originally built into domain-agnostic services, now running across 15+ production products (15 web apps and 2 mobile apps).</li>
+<li>Replaced vendor-locked Cognito auth with a custom authentication and authorization layer using Argon2 hashing, asymmetric public/private-key JWTs, and device fingerprinting; rolled SSO out to 5+ products and addressed VAPT findings.</li>
+<li>Owned services through production monitoring and incident response.</li>
+</ul>
+</div>
+
+<div class="job">
+<p class="job-line"><span class="co">Shapoorji Pallonji Finance (SPFPL)</span> <span class="dates">&mdash; July 2022 to November 2025</span></p>
+<p class="job-role">Senior Software Developer, Mumbai, India</p>
+<ul>
+<li>Built an event-driven notification system, RBAC, and a multi-stage approval engine from scratch on Node.js and PostgreSQL, with permission-driven dynamic UI rendering, forming the foundation later reused across the product ecosystem.</li>
+<li>Diagnosed and fixed a Cognito custom-message Lambda race condition by dropping an external API call and resolving user identity via clientMetadata, cutting billed Lambda duration.</li>
+<li>Owned full-stack features end to end across React frontends, Node.js APIs, and PostgreSQL data models, and delivered the authentication platform on AWS Cognito (MFA, SSO, concurrent-login detection, session management).</li>
+<li>Integrated my RBAC and approval engine into a separate team's project end to end and had it live in 2 weeks.</li>
+</ul>
+</div>
+
+<div class="job">
+<p class="job-line"><span class="co">Pangea Tech</span> <span class="dates">&mdash; 2022</span></p>
+<p class="job-role">Software Developer, Bangalore, India</p>
+<ul>
+<li>Built full-stack features for the TuringXai data platform covering data processing, analysis, and visualization.</li>
+</ul>
+</div>
+
+<div class="job">
+<p class="job-line"><span class="co">Avotrix Technology (Sony Pictures Networks)</span> <span class="dates">&mdash; 2020 to 2022</span></p>
+<p class="job-role">Software Engineer, Mumbai, India</p>
+<ul>
+<li>Developed and supported web and mobile features on a PLC-based platform in a media organization and resolved UI, process-flow, and reporting defects across Android, iOS, and web.</li>
+</ul>
+</div>
+
+<div class="job">
+<p class="job-line"><span class="co">Techera IT Consultancy (L&amp;T Technology Services)</span> <span class="dates">&mdash; 2019 to 2020</span></p>
+<p class="job-role">Software Engineer, Mumbai, India</p>
+<ul>
+<li>Tested mobile telecom features across LTE, GSM, VoWiFi, VoLTE, and 3G/4G and supported the Zebra Hawkeye Qualcomm baseline-upgrade project.</li>
+</ul>
+</div>
+
+<h2>Projects</h2>
+<ul>
+<li><span class="proj-name">Distributed Event-Driven Notification System</span> <span class="proj-tech">(RabbitMQ, Node.js)</span> &mdash; Built a real-time notification service for web and mobile that cut duplicate notifications by 40% through idempotent message handling, with consumer retry strategies, dead-letter queues, and priority-based routing.</li>
+<li><span class="proj-name">OTP-based Multi-Factor Authentication Service</span> <span class="proj-tech">(Node.js, Redis)</span> &mdash; Built a secure MFA service with session management, device fingerprinting, and concurrent login detection, using token-based authentication with Redis caching for low-latency validation, plus retry logic and circuit breakers.</li>
+</ul>
+
+<h2>Education</h2>
+<p class="edu">Bachelor of Engineering, Electronics &mdash; Vivekanand Education Society's Institute of Technology (VESIT), University of Mumbai, 2019</p>
+
+</body></html>
