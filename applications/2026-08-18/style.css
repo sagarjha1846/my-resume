@@ -1,0 +1,50 @@
+@page { size: A4; margin: 13mm 14mm; }
+* { box-sizing: border-box; }
+body {
+  font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+  font-size: 10pt;
+  line-height: 1.34;
+  color: #000;
+  margin: 0;
+}
+h1 {
+  font-size: 19pt;
+  letter-spacing: 0.5px;
+  margin: 0 0 2pt 0;
+  font-weight: bold;
+}
+.tagline { font-size: 10.5pt; font-weight: bold; margin: 0 0 3pt 0; }
+.contact { font-size: 9.3pt; margin: 0 0 2pt 0; }
+h2 {
+  font-size: 10.5pt;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  border-bottom: 1px solid #000;
+  padding-bottom: 2pt;
+  margin: 11pt 0 6pt 0;
+  font-weight: bold;
+}
+p { margin: 0 0 5pt 0; text-align: left; }
+ul { margin: 3pt 0 6pt 0; padding-left: 15pt; }
+li { margin-bottom: 2.6pt; }
+.job { margin-bottom: 8pt; }
+.jobline {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10pt;
+}
+.emp { font-weight: bold; font-size: 10.3pt; }
+.dates { font-size: 9.3pt; white-space: nowrap; }
+.role { font-size: 9.8pt; font-style: italic; margin: 0; }
+.skillrow { margin-bottom: 3.4pt; }
+.skillrow b { font-weight: bold; }
+.proj { font-weight: bold; }
+.projtech { font-style: italic; font-weight: normal; }
+.edu { margin: 0; }
+/* Cover letter */
+.letter { font-size: 10.5pt; line-height: 1.5; }
+.letter p { margin: 0 0 9pt 0; }
+.lh { margin-bottom: 14pt; }
+.lh .n { font-size: 15pt; font-weight: bold; }
+hr { border: none; border-top: 1px solid #000; margin: 6pt 0 12pt 0; }
